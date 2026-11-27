@@ -1,0 +1,20 @@
+{
+  "name": "patungin",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Patungin: web app penghitung patungan dengan Next.js dan SQLite",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  }
+}
