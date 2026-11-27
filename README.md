@@ -1,29 +1,3 @@
-# Patungin 💗
-
-Web app untuk **menghitung patungan secara adil**: pajak, service, dan diskon dibagi sesuai porsi pesanan, ongkir dibagi rata, lalu hasilnya bisa dikirim ke WhatsApp dan dicatat siapa yang sudah lunas. Riwayat disimpan di **database SQLite**.
-
-Tugas **Weekly Class #2 Web Development, GDGoC Universitas Gunadarma**, tema **Tech for Convenience**.
-
-Dokumen perancangan lengkap (Requirement, Scope, Rancangan Database, User Flow, Task Breakdown) ada di [PERANCANGAN.md](PERANCANGAN.md).
-
-## Fitur
-
-- Tambah dan hapus peserta secara dinamis
-- Validasi input di browser dan validasi ulang di server
-- Perhitungan proporsional pajak, service, diskon, dan ongkir
-- Pembulatan ke atas per Rp100 biar gampang transfer
-- Salin ringkasan atau kirim langsung ke WhatsApp
-- Riwayat dan status lunas tersimpan di SQLite (CRUD lengkap lewat Server Actions)
-- Endpoint API `GET /api/patungan` dalam format JSON
-- Tampilan responsive, nyaman di HP
-
-## Teknologi
-
-- **Next.js 16** (App Router, Server Components, Server Actions)
-- **React 19**
-- **SQLite** bawaan Node.js (`node:sqlite`), tanpa library database tambahan
-- CSS murni (tema pink)
-
 ## Cara Menjalankan
 
 **Syarat:** Node.js versi **22.13 atau lebih baru** (disarankan versi LTS dari [nodejs.org](https://nodejs.org)). Cek dengan `node -v`.
